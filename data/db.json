@@ -1,0 +1,68 @@
+{
+  "users": [
+    {
+      "id": "usr_ef5dc219-d3ce-40a7-ab96-35bb04df7a63",
+      "name": "Admin",
+      "email": "admin@aggro.local",
+      "role": "admin",
+      "passwordHash": "$2a$10$6HxfN.ujr6Y3QwhAukfaPeVrJraGzWEfgKeuZn8Q7zbao4JEpzTp.",
+      "createdAt": "2026-05-15T10:04:19.448Z"
+    },
+    {
+      "id": "usr_c9c5eb93-f682-4d97-9347-fe7486a3ee10",
+      "name": "Owner One",
+      "email": "owner@aggro.local",
+      "role": "owner",
+      "passwordHash": "$2a$10$cbXOS/GkkEOnA6nUEruvg.Bpf/KHd5UlG0uDbOhSsr5eM62sYCSZy",
+      "createdAt": "2026-05-15T10:04:19.796Z"
+    },
+    {
+      "id": "usr_8c879350-ca24-4d1a-82d6-5806dbc11086",
+      "name": "Customer One",
+      "email": "customer@aggro.local",
+      "role": "customer",
+      "passwordHash": "$2a$10$D8s5hIPArECRS6TSINacUOpsM0DYD0tF.JORyQi2ZZVOt0xbyvtFa",
+      "createdAt": "2026-05-15T10:04:20.161Z"
+    }
+  ],
+  "animals": [
+    {
+      "id": "anm_54008da5-b2d3-4f51-9226-3b7d27bff0e4",
+      "type": "cow",
+      "title": "Healthy Dairy Cow",
+      "description": "Strong, vaccinated, and good milk yield. Perfect for farm expansion.",
+      "imageUrl": "https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=1600&q=80",
+      "videoUrl": "https://www.youtube.com/watch?v=QmZpXoU5XWg",
+      "listedPrice": 1200,
+      "ownerId": "usr_c9c5eb93-f682-4d97-9347-fe7486a3ee10",
+      "isActive": true,
+      "createdAt": "2026-05-15T10:04:20.163Z"
+    },
+    {
+      "id": "anm_549ea333-13fc-4de3-bcd9-8b9babb685fa",
+      "type": "goat",
+      "title": "Young Boer Goat",
+      "description": "Fast-growing meat breed goat. Great health condition.",
+      "imageUrl": "https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=1600&q=80",
+      "videoUrl": "https://www.youtube.com/watch?v=Jp6i4jJgGYo",
+      "ownerId": "usr_c9c5eb93-f682-4d97-9347-fe7486a3ee10",
+      "isActive": true,
+      "createdAt": "2026-05-15T10:04:20.163Z"
+    },
+    {
+      "id": "anm_4063069e-630e-4465-96ec-a2886ba00352",
+      "type": "cow",
+      "title": "Pregnant Cow (Price on request)",
+      "description": "Premium breed, price will be provided by owner after inquiry.",
+      "imageUrl": "https://images.unsplash.com/photo-1545468253-4f9d5c2b6caa?auto=format&fit=crop&w=1600&q=80",
+      "ownerId": "usr_c9c5eb93-f682-4d97-9347-fe7486a3ee10",
+      "isActive": true,
+      "createdAt": "2026-05-15T10:04:20.163Z"
+    }
+  ],
+  "addresses": [],
+  "priceInquiries": [],
+  "orders": [],
+  "deliveries": [],
+  "invoices": []
+}

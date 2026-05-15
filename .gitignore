@@ -1,0 +1,22 @@
+# See https://nextjs.org/docs/app/building-your-application/configuring/environment-variables#environment-variable-load-order
+.env*.local
+
+# dependencies
+node_modules
+
+# Next.js
+.next
+out
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+
